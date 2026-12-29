@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Ilé-Ifẹ̀ Heritage",
+    "slug": "ife-heritage",
+    "scheme": "ifeheritage",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "android": {
+      "package": "ng.com.opensourcenet.ifeheritage",
+      "versionCode": 1
+    },
+    "plugins": ["expo-sqlite"],
+    "assetBundlePatterns": ["**/*"]
+  }
+}

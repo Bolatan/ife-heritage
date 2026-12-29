@@ -1,0 +1,110 @@
+[
+  {
+    "id": "history",
+    "en": "Our history",
+    "yo": "Ìtàn wa",
+    "icon": "book-outline"
+  },
+  {
+    "id": "quarter",
+    "en": "Six quarters",
+    "yo": "Ìpín mẹ́fà",
+    "icon": "map-outline"
+  },
+  {
+    "id": "person",
+    "en": "Our people",
+    "yo": "Àwọn ènìyàn wa",
+    "icon": "people-outline"
+  },
+  {
+    "id": "royal",
+    "en": "Royal heritage",
+    "yo": "Àṣà ọba",
+    "icon": "ribbon-outline"
+  },
+  {
+    "id": "settlement",
+    "en": "Ancient settlements",
+    "yo": "Àwọn ìlú àtijọ́",
+    "icon": "business-outline"
+  },
+  {
+    "id": "compound",
+    "en": "Family compounds",
+    "yo": "Agbo ilé",
+    "icon": "home-outline"
+  },
+  {
+    "id": "culture",
+    "en": "Culture & festivals",
+    "yo": "Àṣà àti àjọyọ̀",
+    "icon": "calendar-outline"
+  },
+  {
+    "id": "landmark",
+    "en": "Landmarks",
+    "yo": "Àwọn ibi ìtàn",
+    "icon": "location-outline"
+  },
+  {
+    "id": "museum",
+    "en": "Digital museum",
+    "yo": "Ilé ìṣẹ̀ǹbáyé",
+    "icon": "images-outline"
+  },
+  {
+    "id": "oral",
+    "en": "Oral history & Oríkì",
+    "yo": "Ìtàn ẹnu àti oríkì",
+    "icon": "mic-outline"
+  },
+  {
+    "id": "library",
+    "en": "Digital library",
+    "yo": "Ilé ìkàwé",
+    "icon": "library-outline"
+  },
+  {
+    "id": "memorial",
+    "en": "In memoriam",
+    "yo": "Ìrántí",
+    "icon": "flower-outline"
+  },
+  {
+    "id": "diaspora",
+    "en": "Diaspora",
+    "yo": "Àwọn ará òkèèrè",
+    "icon": "globe-outline"
+  },
+  {
+    "id": "quiz",
+    "en": "Knowledge quiz",
+    "yo": "Ìdánwò ìmọ̀",
+    "icon": "school-outline"
+  },
+  {
+    "id": "assistant",
+    "en": "Heritage guide",
+    "yo": "Olùtọ́nisọ́nà",
+    "icon": "sparkles-outline"
+  },
+  {
+    "id": "contribute",
+    "en": "Contribute",
+    "yo": "Ṣe ìrànlọ́wọ́",
+    "icon": "create-outline"
+  },
+  {
+    "id": "today",
+    "en": "Today in history",
+    "yo": "Òní nínú ìtàn",
+    "icon": "time-outline"
+  },
+  {
+    "id": "notification",
+    "en": "Announcements",
+    "yo": "Ìkéde",
+    "icon": "notifications-outline"
+  }
+]

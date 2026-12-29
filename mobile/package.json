@@ -1,0 +1,24 @@
+{
+  "name": "@ife/mobile",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.ts",
+  "scripts": {
+    "start": "expo start",
+    "typecheck": "tsc --noEmit",
+    "export:android": "expo export --platform android"
+  },
+  "dependencies": {
+    "expo": "~54.0.33",
+    "react": "19.1.0",
+    "react-native": "0.81.5",
+    "expo-sqlite": "~16.0.10",
+    "expo-speech": "~14.0.8",
+    "expo-notifications": "~0.32.16",
+    "@expo/vector-icons": "^15.0.3"
+  },
+  "devDependencies": {
+    "@types/react": "~19.1.10",
+    "typescript": "~5.9.2"
+  }
+}

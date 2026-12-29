@@ -1,0 +1,1142 @@
+[
+  {
+    "id": "origins",
+    "kind": "history",
+    "title": "Origins of Ilé-Ifẹ̀",
+    "body": "Yoruba traditions describe Ifẹ̀ as a sacred place of creation and the ancestral centre of Yoruba kingship. Accounts of Odùduwà and Ọbàtálá convey religious and cultural meaning; they should not be read as an archaeologically established chronology.",
+    "titleYo": "Ìpilẹ̀ṣẹ̀ Ilé-Ifẹ̀",
+    "bodyYo": "Àṣà Yorùbá ka Ilé-Ifẹ̀ sí ibi ìpilẹ̀ṣẹ̀ ayé àti ìjọba Yorùbá.",
+    "sources": [
+      {
+        "label": "Metropolitan Museum of Art: Ife",
+        "url": "https://www.metmuseum.org/essays/ife-from-ca-6th-century"
+      }
+    ],
+    "verification": "oral-tradition",
+    "state": "published",
+    "quarter": "",
+    "life": "unknown",
+    "profession": "",
+    "period": "Origins",
+    "media": []
+  },
+  {
+    "id": "early",
+    "kind": "history",
+    "title": "The early settlements",
+    "body": "Historical scholarship describes a group of independent settlements before the consolidation of Ifẹ̀. Later traditions associate the consolidation with Odùduwà. Names and boundaries differ across accounts.",
+    "titleYo": "Àwọn ìlú ìgbàanì",
+    "bodyYo": "Àwọn ìtàn sọ pé ọ̀pọ̀ ìlú kéékèèké wà kí ìjọba Ifẹ̀ tó di ọ̀kan.",
+    "sources": [
+      {
+        "label": "Historical research: Ife–Modakeke relations",
+        "url": "https://repository.run.edu.ng/server/api/core/bitstreams/cbc5fd86-292d-49f7-8098-6349d59daae0/content#page=4"
+      }
+    ],
+    "verification": "sourced",
+    "state": "published",
+    "quarter": "",
+    "life": "unknown",
+    "profession": "",
+    "period": "Early Ifẹ̀",
+    "media": []
+  },
+  {
+    "id": "classical",
+    "kind": "history",
+    "title": "Classical Ifẹ̀",
+    "body": "Ifẹ̀ developed a rich sculptural tradition in clay, stone and copper alloys. The naturalistic works are important evidence of West African artistic and urban achievement.",
+    "titleYo": "Ifẹ̀ ìgbàanì",
+    "bodyYo": "Ifẹ̀ ní iṣẹ́ ọnà amọ̀, òkúta àti irin tí ó gbajúmọ̀.",
+    "sources": [
+      {
+        "label": "Metropolitan Museum of Art: Ife",
+        "url": "https://www.metmuseum.org/essays/ife-from-ca-6th-century"
+      }
+    ],
+    "verification": "sourced",
+    "state": "published",
+    "quarter": "",
+    "life": "unknown",
+    "profession": "",
+    "period": "Medieval period",
+    "media": []
+  },
+  {
+    "id": "glass",
+    "kind": "history",
+    "title": "Igbo Olokun and glass production",
+    "body": "Excavations at Igbo Olokun support local glass manufacture and bead production between the eleventh and fifteenth centuries. Chemical analysis indicates a distinctive West African technological tradition.",
+    "titleYo": "Iṣẹ́ ìlẹ̀kẹ̀ ní Igbó Olókun",
+    "bodyYo": "Àwọn awalẹ̀pìtàn rí ẹ̀rí iṣẹ́ gíláàsì àti ìlẹ̀kẹ̀ ní Ifẹ̀.",
+    "sources": [
+      {
+        "label": "Antiquity: Igbo Olokun glassmaking",
+        "url": "https://www.cambridge.org/core/journals/antiquity/article/abs/ileife-and-igbo-olokun-in-the-history-of-glass-in-west-africa/271A101DC136996C91364464ED61A258"
+      }
+    ],
+    "verification": "sourced",
+    "state": "published",
+    "quarter": "",
+    "life": "unknown",
+    "profession": "",
+    "period": "11th–15th centuries",
+    "media": []
+  },
+  {
+    "id": "governance",
+    "kind": "history",
+    "title": "Traditional governance",
+    "body": "The Ooni works with chiefs and heads of households. Scholarship examining oral literature emphasises their continuing importance in local governance.",
+    "titleYo": "Ìṣàkóso ìbílẹ̀",
+    "bodyYo": "Ọọ̀ni àti àwọn olóyè ní ipa pàtàkì nínú ìṣàkóso Ifẹ̀.",
+    "sources": [
+      {
+        "label": "Journal of Multi-Disciplinary Studies",
+        "url": "https://jms.org.ng/traditional-institutions-governance-and-politics-in-ile-ife-the-oral-literature-perspective/"
+      }
+    ],
+    "verification": "sourced",
+    "state": "published",
+    "quarter": "",
+    "life": "unknown",
+    "profession": "",
+    "period": "",
+    "media": []
+  },
+  {
+    "id": "migration",
+    "kind": "history",
+    "title": "Migration and neighbouring kingdoms",
+    "body": "Historical accounts associate Oranmiyan with the foundation of Oyo. Ifẹ̀ remained a centre of ancestral identity even as other Yoruba states grew in political power. Sources also describe migration and periods of tension with neighbouring communities; reconciliation and shared heritage are important themes.",
+    "titleYo": "",
+    "bodyYo": "",
+    "sources": [
+      {
+        "label": "Historical research: Ife–Modakeke relations",
+        "url": "https://repository.run.edu.ng/server/api/core/bitstreams/cbc5fd86-292d-49f7-8098-6349d59daae0/content#page=4"
+      }
+    ],
+    "verification": "sourced",
+    "state": "published",
+    "quarter": "",
+    "life": "unknown",
+    "profession": "",
+    "period": "Precolonial era",
+    "media": []
+  },
+  {
+    "id": "modern",
+    "kind": "history",
+    "title": "University of Ife",
+    "body": "Established in the early 1960s, the University of Ife became Obafemi Awolowo University in 1987. Its presence has made the city an important centre of higher education.",
+    "titleYo": "Yunifásítì Ifẹ̀",
+    "bodyYo": "Yunifásítì Ifẹ̀ ni a dá sílẹ̀ ní àwọn ọdún 1960; a sọ orúkọ rẹ̀ di Obafemi Awolowo University ní 1987.",
+    "sources": [
+      {
+        "label": "OAU institutional history",
+        "url": "https://oauife.edu.ng/the-foundation/"
+      }
+    ],
+    "verification": "sourced",
+    "state": "published",
+    "quarter": "",
+    "life": "unknown",
+    "profession": "",
+    "period": "1962–present",
+    "media": []
+  },
+  {
+    "id": "iremo",
+    "kind": "quarter",
+    "title": "Iremo",
+    "body": "Iremo is named among the traditional quarters formed in accounts of the consolidation of Ifẹ̀. Parakin is associated with the title Obalufe in early settlement accounts.",
+    "titleYo": "Ìrẹmọ",
+    "bodyYo": "Ọ̀kan lára àwọn mẹ́fà ìpín ìbílẹ̀ Ilé-Ifẹ̀ ni Ìrẹmọ.",
+    "sources": [
+      {
+        "label": "Historical research: Ife–Modakeke relations",
+        "url": "https://repository.run.edu.ng/server/api/core/bitstreams/cbc5fd86-292d-49f7-8098-6349d59daae0/content#page=4"
+      },
+      {
+        "label": "Osun structure plans",
+        "url": "https://unhabitat.org/sites/default/files/2020/09/abridged_report_state_of_osun_structure_plans_project.pdf#page=52"
+      }
+    ],
+    "verification": "sourced",
+    "state": "published",
+    "quarter": "Iremo",
+    "life": "unknown",
+    "profession": "",
+    "period": "",
+    "media": []
+  },
+  {
+    "id": "moore",
+    "kind": "quarter",
+    "title": "Moore",
+    "body": "Moore is named in accounts of the six quarters. Historical research connects the origins of Oke-Igbo and Ido Ajinare founders with Moore.",
+    "titleYo": "Mọọrẹ",
+    "bodyYo": "Ọ̀kan lára àwọn mẹ́fà ìpín ìbílẹ̀ Ilé-Ifẹ̀ ni Mọọrẹ.",
+    "sources": [
+      {
+        "label": "Historical research: Ife–Modakeke relations",
+        "url": "https://repository.run.edu.ng/server/api/core/bitstreams/cbc5fd86-292d-49f7-8098-6349d59daae0/content#page=4"
+      },
+      {
+        "label": "Osun structure plans",
+        "url": "https://unhabitat.org/sites/default/files/2020/09/abridged_report_state_of_osun_structure_plans_project.pdf#page=52"
+      }
+    ],
+    "verification": "sourced",
+    "state": "published",
+    "quarter": "Moore",
+    "life": "unknown",
+    "profession": "",
+    "period": "",
+    "media": []
+  },
+  {
+    "id": "ilode",
+    "kind": "quarter",
+    "title": "Ilode",
+    "body": "Ilode is one of the six documented quarters. Its particular founding narrative and compound histories need further local archival corroboration.",
+    "titleYo": "Ìlódè",
+    "bodyYo": "Ọ̀kan lára àwọn mẹ́fà ìpín ìbílẹ̀ Ilé-Ifẹ̀ ni Ìlódè.",
+    "sources": [
+      {
+        "label": "Historical research: Ife–Modakeke relations",
+        "url": "https://repository.run.edu.ng/server/api/core/bitstreams/cbc5fd86-292d-49f7-8098-6349d59daae0/content#page=4"
+      },
+      {
+        "label": "Osun structure plans",
+        "url": "https://unhabitat.org/sites/default/files/2020/09/abridged_report_state_of_osun_structure_plans_project.pdf#page=52"
+      }
+    ],
+    "verification": "sourced",
+    "state": "published",
+    "quarter": "Ilode",
+    "life": "unknown",
+    "profession": "",
+    "period": "",
+    "media": []
+  },
+  {
+    "id": "ilare",
+    "kind": "quarter",
+    "title": "Ilare",
+    "body": "Historical research links the founders of Igbajo and Omupo with Ilare. It also describes Sabo as a settlement within the quarter.",
+    "titleYo": "Ìlàrẹ",
+    "bodyYo": "Ọ̀kan lára àwọn mẹ́fà ìpín ìbílẹ̀ Ilé-Ifẹ̀ ni Ìlàrẹ.",
+    "sources": [
+      {
+        "label": "Historical research: Ife–Modakeke relations",
+        "url": "https://repository.run.edu.ng/server/api/core/bitstreams/cbc5fd86-292d-49f7-8098-6349d59daae0/content#page=4"
+      },
+      {
+        "label": "Osun structure plans",
+        "url": "https://unhabitat.org/sites/default/files/2020/09/abridged_report_state_of_osun_structure_plans_project.pdf#page=52"
+      }
+    ],
+    "verification": "sourced",
+    "state": "published",
+    "quarter": "Ilare",
+    "life": "unknown",
+    "profession": "",
+    "period": "",
+    "media": []
+  },
+  {
+    "id": "okerewe",
+    "kind": "quarter",
+    "title": "Okerewe",
+    "body": "Historical accounts link the founders of Ijebu Igbo and Ifewara with Okerewe. These genealogical traditions require comparison with community records.",
+    "titleYo": "Òkèrèwè",
+    "bodyYo": "Ọ̀kan lára àwọn mẹ́fà ìpín ìbílẹ̀ Ilé-Ifẹ̀ ni Òkèrèwè.",
+    "sources": [
+      {
+        "label": "Historical research: Ife–Modakeke relations",
+        "url": "https://repository.run.edu.ng/server/api/core/bitstreams/cbc5fd86-292d-49f7-8098-6349d59daae0/content#page=4"
+      },
+      {
+        "label": "Osun structure plans",
+        "url": "https://unhabitat.org/sites/default/files/2020/09/abridged_report_state_of_osun_structure_plans_project.pdf#page=52"
+      }
+    ],
+    "verification": "sourced",
+    "state": "published",
+    "quarter": "Okerewe",
+    "life": "unknown",
+    "profession": "",
+    "period": "",
+    "media": []
+  },
+  {
+    "id": "iraye",
+    "kind": "quarter",
+    "title": "Iraye",
+    "body": "Iraye appears both as an early settlement associated with Obalaaye and as a traditional quarter. Some accounts distinguish five original quarters and Iraye as a later sixth quarter.",
+    "titleYo": "Ìráyè",
+    "bodyYo": "Ọ̀kan lára àwọn mẹ́fà ìpín ìbílẹ̀ Ilé-Ifẹ̀ ni Ìráyè.",
+    "sources": [
+      {
+        "label": "Historical research: Ife–Modakeke relations",
+        "url": "https://repository.run.edu.ng/server/api/core/bitstreams/cbc5fd86-292d-49f7-8098-6349d59daae0/content#page=4"
+      },
+      {
+        "label": "Osun structure plans",
+        "url": "https://unhabitat.org/sites/default/files/2020/09/abridged_report_state_of_osun_structure_plans_project.pdf#page=52"
+      }
+    ],
+    "verification": "sourced",
+    "state": "published",
+    "quarter": "Iraye",
+    "life": "unknown",
+    "profession": "",
+    "period": "",
+    "media": []
+  },
+  {
+    "id": "settlement-iddo",
+    "kind": "settlement",
+    "title": "Iddo",
+    "body": "This settlement is identified in historical literature among the thirteen communities preceding unified Ifẹ̀. The associated ruler title is Ompetu. This is a traditional historical account; spellings vary and exact dates are not established.",
+    "titleYo": "",
+    "bodyYo": "",
+    "sources": [
+      {
+        "label": "Historical research: Ife–Modakeke relations",
+        "url": "https://repository.run.edu.ng/server/api/core/bitstreams/cbc5fd86-292d-49f7-8098-6349d59daae0/content#page=4"
+      },
+      {
+        "label": "Osun structure plans",
+        "url": "https://unhabitat.org/sites/default/files/2020/09/abridged_report_state_of_osun_structure_plans_project.pdf#page=52"
+      }
+    ],
+    "verification": "oral-tradition",
+    "state": "published",
+    "quarter": "",
+    "life": "unknown",
+    "profession": "",
+    "period": "",
+    "media": []
+  },
+  {
+    "id": "settlement-iloromu",
+    "kind": "settlement",
+    "title": "Iloromu",
+    "body": "This settlement is identified in historical literature among the thirteen communities preceding unified Ifẹ̀. The associated ruler title is Obaluru. This is a traditional historical account; spellings vary and exact dates are not established.",
+    "titleYo": "",
+    "bodyYo": "",
+    "sources": [
+      {
+        "label": "Historical research: Ife–Modakeke relations",
+        "url": "https://repository.run.edu.ng/server/api/core/bitstreams/cbc5fd86-292d-49f7-8098-6349d59daae0/content#page=4"
+      },
+      {
+        "label": "Osun structure plans",
+        "url": "https://unhabitat.org/sites/default/files/2020/09/abridged_report_state_of_osun_structure_plans_project.pdf#page=52"
+      }
+    ],
+    "verification": "oral-tradition",
+    "state": "published",
+    "quarter": "",
+    "life": "unknown",
+    "profession": "",
+    "period": "",
+    "media": []
+  },
+  {
+    "id": "settlement-ideta",
+    "kind": "settlement",
+    "title": "Ideta",
+    "body": "This settlement is identified in historical literature among the thirteen communities preceding unified Ifẹ̀. The associated ruler title is Obalesun / Obalade. This is a traditional historical account; spellings vary and exact dates are not established.",
+    "titleYo": "",
+    "bodyYo": "",
+    "sources": [
+      {
+        "label": "Historical research: Ife–Modakeke relations",
+        "url": "https://repository.run.edu.ng/server/api/core/bitstreams/cbc5fd86-292d-49f7-8098-6349d59daae0/content#page=4"
+      },
+      {
+        "label": "Osun structure plans",
+        "url": "https://unhabitat.org/sites/default/files/2020/09/abridged_report_state_of_osun_structure_plans_project.pdf#page=52"
+      }
+    ],
+    "verification": "oral-tradition",
+    "state": "published",
+    "quarter": "",
+    "life": "unknown",
+    "profession": "",
+    "period": "",
+    "media": []
+  },
+  {
+    "id": "settlement-odin",
+    "kind": "settlement",
+    "title": "Odin",
+    "body": "This settlement is identified in historical literature among the thirteen communities preceding unified Ifẹ̀. The associated ruler title is Lokore. This is a traditional historical account; spellings vary and exact dates are not established.",
+    "titleYo": "",
+    "bodyYo": "",
+    "sources": [
+      {
+        "label": "Historical research: Ife–Modakeke relations",
+        "url": "https://repository.run.edu.ng/server/api/core/bitstreams/cbc5fd86-292d-49f7-8098-6349d59daae0/content#page=4"
+      },
+      {
+        "label": "Osun structure plans",
+        "url": "https://unhabitat.org/sites/default/files/2020/09/abridged_report_state_of_osun_structure_plans_project.pdf#page=52"
+      }
+    ],
+    "verification": "oral-tradition",
+    "state": "published",
+    "quarter": "",
+    "life": "unknown",
+    "profession": "",
+    "period": "",
+    "media": []
+  },
+  {
+    "id": "settlement-iloran",
+    "kind": "settlement",
+    "title": "Iloran",
+    "body": "This settlement is identified in historical literature among the thirteen communities preceding unified Ifẹ̀. The associated ruler title is Obaloran. This is a traditional historical account; spellings vary and exact dates are not established.",
+    "titleYo": "",
+    "bodyYo": "",
+    "sources": [
+      {
+        "label": "Historical research: Ife–Modakeke relations",
+        "url": "https://repository.run.edu.ng/server/api/core/bitstreams/cbc5fd86-292d-49f7-8098-6349d59daae0/content#page=4"
+      },
+      {
+        "label": "Osun structure plans",
+        "url": "https://unhabitat.org/sites/default/files/2020/09/abridged_report_state_of_osun_structure_plans_project.pdf#page=52"
+      }
+    ],
+    "verification": "oral-tradition",
+    "state": "published",
+    "quarter": "",
+    "life": "unknown",
+    "profession": "",
+    "period": "",
+    "media": []
+  },
+  {
+    "id": "settlement-oke-oja",
+    "kind": "settlement",
+    "title": "Oke Oja",
+    "body": "This settlement is identified in historical literature among the thirteen communities preceding unified Ifẹ̀. The associated ruler title is Obajio. This is a traditional historical account; spellings vary and exact dates are not established.",
+    "titleYo": "",
+    "bodyYo": "",
+    "sources": [
+      {
+        "label": "Historical research: Ife–Modakeke relations",
+        "url": "https://repository.run.edu.ng/server/api/core/bitstreams/cbc5fd86-292d-49f7-8098-6349d59daae0/content#page=4"
+      },
+      {
+        "label": "Osun structure plans",
+        "url": "https://unhabitat.org/sites/default/files/2020/09/abridged_report_state_of_osun_structure_plans_project.pdf#page=52"
+      }
+    ],
+    "verification": "oral-tradition",
+    "state": "published",
+    "quarter": "",
+    "life": "unknown",
+    "profession": "",
+    "period": "",
+    "media": []
+  },
+  {
+    "id": "settlement-imojubi",
+    "kind": "settlement",
+    "title": "Imojubi",
+    "body": "This settlement is identified in historical literature among the thirteen communities preceding unified Ifẹ̀. The associated ruler title is Apata. This is a traditional historical account; spellings vary and exact dates are not established.",
+    "titleYo": "",
+    "bodyYo": "",
+    "sources": [
+      {
+        "label": "Historical research: Ife–Modakeke relations",
+        "url": "https://repository.run.edu.ng/server/api/core/bitstreams/cbc5fd86-292d-49f7-8098-6349d59daae0/content#page=4"
+      },
+      {
+        "label": "Osun structure plans",
+        "url": "https://unhabitat.org/sites/default/files/2020/09/abridged_report_state_of_osun_structure_plans_project.pdf#page=52"
+      }
+    ],
+    "verification": "oral-tradition",
+    "state": "published",
+    "quarter": "",
+    "life": "unknown",
+    "profession": "",
+    "period": "",
+    "media": []
+  },
+  {
+    "id": "settlement-iraye",
+    "kind": "settlement",
+    "title": "Iraye",
+    "body": "This settlement is identified in historical literature among the thirteen communities preceding unified Ifẹ̀. The associated ruler title is Obalaaye. This is a traditional historical account; spellings vary and exact dates are not established.",
+    "titleYo": "",
+    "bodyYo": "",
+    "sources": [
+      {
+        "label": "Historical research: Ife–Modakeke relations",
+        "url": "https://repository.run.edu.ng/server/api/core/bitstreams/cbc5fd86-292d-49f7-8098-6349d59daae0/content#page=4"
+      },
+      {
+        "label": "Osun structure plans",
+        "url": "https://unhabitat.org/sites/default/files/2020/09/abridged_report_state_of_osun_structure_plans_project.pdf#page=52"
+      }
+    ],
+    "verification": "oral-tradition",
+    "state": "published",
+    "quarter": "",
+    "life": "unknown",
+    "profession": "",
+    "period": "",
+    "media": []
+  },
+  {
+    "id": "settlement-ijugbe",
+    "kind": "settlement",
+    "title": "Ijugbe",
+    "body": "This settlement is identified in historical literature among the thirteen communities preceding unified Ifẹ̀. The associated ruler title is Obalejugbe. This is a traditional historical account; spellings vary and exact dates are not established.",
+    "titleYo": "",
+    "bodyYo": "",
+    "sources": [
+      {
+        "label": "Historical research: Ife–Modakeke relations",
+        "url": "https://repository.run.edu.ng/server/api/core/bitstreams/cbc5fd86-292d-49f7-8098-6349d59daae0/content#page=4"
+      },
+      {
+        "label": "Osun structure plans",
+        "url": "https://unhabitat.org/sites/default/files/2020/09/abridged_report_state_of_osun_structure_plans_project.pdf#page=52"
+      }
+    ],
+    "verification": "oral-tradition",
+    "state": "published",
+    "quarter": "",
+    "life": "unknown",
+    "profession": "",
+    "period": "",
+    "media": []
+  },
+  {
+    "id": "settlement-oke-awo",
+    "kind": "settlement",
+    "title": "Oke Awo",
+    "body": "This settlement is identified in historical literature among the thirteen communities preceding unified Ifẹ̀. The associated ruler title is Fegun. This is a traditional historical account; spellings vary and exact dates are not established.",
+    "titleYo": "",
+    "bodyYo": "",
+    "sources": [
+      {
+        "label": "Historical research: Ife–Modakeke relations",
+        "url": "https://repository.run.edu.ng/server/api/core/bitstreams/cbc5fd86-292d-49f7-8098-6349d59daae0/content#page=4"
+      },
+      {
+        "label": "Osun structure plans",
+        "url": "https://unhabitat.org/sites/default/files/2020/09/abridged_report_state_of_osun_structure_plans_project.pdf#page=52"
+      }
+    ],
+    "verification": "oral-tradition",
+    "state": "published",
+    "quarter": "",
+    "life": "unknown",
+    "profession": "",
+    "period": "",
+    "media": []
+  },
+  {
+    "id": "settlement-iwinrin",
+    "kind": "settlement",
+    "title": "Iwinrin",
+    "body": "This settlement is identified in historical literature among the thirteen communities preceding unified Ifẹ̀. The associated ruler title is Obawinrin. This is a traditional historical account; spellings vary and exact dates are not established.",
+    "titleYo": "",
+    "bodyYo": "",
+    "sources": [
+      {
+        "label": "Historical research: Ife–Modakeke relations",
+        "url": "https://repository.run.edu.ng/server/api/core/bitstreams/cbc5fd86-292d-49f7-8098-6349d59daae0/content#page=4"
+      },
+      {
+        "label": "Osun structure plans",
+        "url": "https://unhabitat.org/sites/default/files/2020/09/abridged_report_state_of_osun_structure_plans_project.pdf#page=52"
+      }
+    ],
+    "verification": "oral-tradition",
+    "state": "published",
+    "quarter": "",
+    "life": "unknown",
+    "profession": "",
+    "period": "",
+    "media": []
+  },
+  {
+    "id": "settlement-parakin",
+    "kind": "settlement",
+    "title": "Parakin",
+    "body": "This settlement is identified in historical literature among the thirteen communities preceding unified Ifẹ̀. The associated ruler title is Obalufe. This is a traditional historical account; spellings vary and exact dates are not established.",
+    "titleYo": "",
+    "bodyYo": "",
+    "sources": [
+      {
+        "label": "Historical research: Ife–Modakeke relations",
+        "url": "https://repository.run.edu.ng/server/api/core/bitstreams/cbc5fd86-292d-49f7-8098-6349d59daae0/content#page=4"
+      },
+      {
+        "label": "Osun structure plans",
+        "url": "https://unhabitat.org/sites/default/files/2020/09/abridged_report_state_of_osun_structure_plans_project.pdf#page=52"
+      }
+    ],
+    "verification": "oral-tradition",
+    "state": "published",
+    "quarter": "",
+    "life": "unknown",
+    "profession": "",
+    "period": "",
+    "media": []
+  },
+  {
+    "id": "settlement-omologun",
+    "kind": "settlement",
+    "title": "Omologun",
+    "body": "This settlement is identified in historical literature among the thirteen communities preceding unified Ifẹ̀. The associated ruler title is Obadio. This is a traditional historical account; spellings vary and exact dates are not established.",
+    "titleYo": "",
+    "bodyYo": "",
+    "sources": [
+      {
+        "label": "Historical research: Ife–Modakeke relations",
+        "url": "https://repository.run.edu.ng/server/api/core/bitstreams/cbc5fd86-292d-49f7-8098-6349d59daae0/content#page=4"
+      },
+      {
+        "label": "Osun structure plans",
+        "url": "https://unhabitat.org/sites/default/files/2020/09/abridged_report_state_of_osun_structure_plans_project.pdf#page=52"
+      }
+    ],
+    "verification": "oral-tradition",
+    "state": "published",
+    "quarter": "",
+    "life": "unknown",
+    "profession": "",
+    "period": "",
+    "media": []
+  },
+  {
+    "id": "ogunwusi",
+    "kind": "person",
+    "title": "Oba Adeyeye Enitan Ogunwusi",
+    "body": "Ojaja II ascended the throne in 2015. He belongs to the Giesi ruling house and has a background in business. His palace biography identifies him with the Ojaja royal compound.",
+    "titleYo": "",
+    "bodyYo": "",
+    "sources": [
+      {
+        "label": "Palace biography",
+        "url": "https://www.oonirisa.org/biography"
+      },
+      {
+        "label": "Osun State government",
+        "url": "https://www.osunstate.gov.ng/2015/10/ooni-elect-adeyeye-ogunwusi-story-world-importantly-people-ile-ife/"
+      }
+    ],
+    "verification": "sourced",
+    "state": "published",
+    "quarter": "",
+    "life": "living",
+    "profession": "Royalty",
+    "period": "2015–present",
+    "media": [],
+    "royal": true,
+    "eventDate": "2015-12-07"
+  },
+  {
+    "id": "aderemi",
+    "kind": "person",
+    "title": "Oba Adesoji Aderemi",
+    "body": "Born in Ifẹ̀ in 1889, he reigned from 1930 until his death in 1980. He also served as governor of the Western Region from 1960 to 1962.",
+    "titleYo": "",
+    "bodyYo": "",
+    "sources": [
+      {
+        "label": "Nigerian Dictionary of National Biography",
+        "url": "https://ndnb.ng/biography/adesoji-aderemi"
+      }
+    ],
+    "verification": "sourced",
+    "state": "published",
+    "quarter": "",
+    "life": "deceased",
+    "profession": "Royalty",
+    "period": "1930–1980",
+    "media": [],
+    "royal": true,
+    "eventDate": "1980-07-03"
+  },
+  {
+    "id": "sijuwade",
+    "kind": "person",
+    "title": "Oba Okunade Sijuwade",
+    "body": "Olubuse II succeeded Aderemi in 1980 and reigned until his death in 2015. He belonged to the Ogboru royal family.",
+    "titleYo": "",
+    "bodyYo": "",
+    "sources": [
+      {
+        "label": "The Guardian Nigeria",
+        "url": "https://guardian.ng/opinion/rare-gems-ooni-aderemi-and-sijuwade/"
+      }
+    ],
+    "verification": "sourced",
+    "state": "published",
+    "quarter": "",
+    "life": "deceased",
+    "profession": "Royalty",
+    "period": "1980–2015",
+    "media": [],
+    "royal": true
+  },
+  {
+    "id": "oduduwa",
+    "kind": "person",
+    "title": "Odùduwà",
+    "body": "Yoruba traditions associate Odùduwà with the founding of sacred kingship in Ifẹ̀. The narratives vary, and precise biographical dates cannot be established.",
+    "titleYo": "",
+    "bodyYo": "",
+    "sources": [
+      {
+        "label": "Metropolitan Museum of Art: Ife",
+        "url": "https://www.metmuseum.org/essays/ife-from-ca-6th-century"
+      }
+    ],
+    "verification": "oral-tradition",
+    "state": "published",
+    "quarter": "",
+    "life": "unknown",
+    "profession": "Historical personalities",
+    "period": "",
+    "media": [],
+    "royal": true
+  },
+  {
+    "id": "oranmiyan",
+    "kind": "person",
+    "title": "Oranmiyan",
+    "body": "Traditional historical accounts associate this Ifẹ̀ prince with the founding of Oyo. The chronology of his life remains uncertain.",
+    "titleYo": "",
+    "bodyYo": "",
+    "sources": [
+      {
+        "label": "Historical research: Ife–Modakeke relations",
+        "url": "https://repository.run.edu.ng/server/api/core/bitstreams/cbc5fd86-292d-49f7-8098-6349d59daae0/content#page=4"
+      }
+    ],
+    "verification": "oral-tradition",
+    "state": "published",
+    "quarter": "",
+    "life": "unknown",
+    "profession": "Historical personalities",
+    "period": "",
+    "media": [],
+    "royal": true
+  },
+  {
+    "id": "ayedun",
+    "kind": "person",
+    "title": "Adetona Sikiru Ayedun",
+    "body": "An Osun State government interview in 2014 identifies him as an Ifẹ̀ indigene, university graduate and then commissioner responsible for home affairs, culture and tourism. Current life status has not been independently confirmed.",
+    "titleYo": "",
+    "bodyYo": "",
+    "sources": [
+      {
+        "label": "Osun State government interview",
+        "url": "https://www.osunstate.gov.ng/2014/06/interview-come-realise-essence-living-holding-political-office-serve-people-hon-sikiru-ayedun/"
+      }
+    ],
+    "verification": "sourced",
+    "state": "published",
+    "quarter": "",
+    "life": "unknown",
+    "profession": "Governance",
+    "period": "",
+    "media": []
+  },
+  {
+    "id": "ajilesoro",
+    "kind": "person",
+    "title": "Taofeek Abimbola Ajilesoro",
+    "body": "An Ifẹ̀ indigene elected to represent the Ifẹ̀ federal constituency in the House of Representatives in 2019 and again in 2023.",
+    "titleYo": "",
+    "bodyYo": "",
+    "sources": [
+      {
+        "label": "Diaspora representative profile",
+        "url": "https://diasporarha.com/ajilesoro-taofeek-abimbola-hon"
+      }
+    ],
+    "verification": "sourced",
+    "state": "published",
+    "quarter": "",
+    "life": "living",
+    "profession": "Governance",
+    "period": "",
+    "media": []
+  },
+  {
+    "id": "peju",
+    "kind": "person",
+    "title": "Peju Johnson",
+    "body": "In interviews published in 2018, the Yoruba film actor described being born in Ilé-Ifẹ̀ and attending schools in Osun State. Birthplace is documented; ancestral quarter and indigene status are not established.",
+    "titleYo": "",
+    "bodyYo": "",
+    "sources": [
+      {
+        "label": "ThisDay interview",
+        "url": "https://www.thisdaylive.com/2018/10/13/peju-johnson-true-beauty-comes-from-what-lies-inside-a-woman-not-the-outside-features/"
+      }
+    ],
+    "verification": "needs-review",
+    "state": "review",
+    "quarter": "",
+    "life": "unknown",
+    "profession": "Arts & entertainment",
+    "period": "",
+    "media": [],
+    "stateNote": "Birthplace only; ancestral affiliation unconfirmed"
+  },
+  {
+    "id": "ojaja",
+    "kind": "compound",
+    "title": "Ojaja Royal Compound",
+    "body": "The palace biography identifies Ojaja Royal Compound of Agbedegbede within the Giesi ruling house as the ancestral compound of Ooni Ogunwusi. Additional lineage details require family consent.",
+    "titleYo": "",
+    "bodyYo": "",
+    "sources": [
+      {
+        "label": "Palace biography",
+        "url": "https://www.oonirisa.org/biography"
+      }
+    ],
+    "verification": "sourced",
+    "state": "published",
+    "quarter": "",
+    "life": "unknown",
+    "profession": "",
+    "period": "",
+    "media": []
+  },
+  {
+    "id": "igbo-olokun",
+    "kind": "landmark",
+    "title": "Igbo Olokun",
+    "body": "An archaeological site famous for evidence of early glassmaking. No precise visitor location or access permission is asserted.",
+    "titleYo": "",
+    "bodyYo": "",
+    "sources": [
+      {
+        "label": "Antiquity: Igbo Olokun glassmaking",
+        "url": "https://www.cambridge.org/core/journals/antiquity/article/abs/ileife-and-igbo-olokun-in-the-history-of-glass-in-west-africa/271A101DC136996C91364464ED61A258"
+      }
+    ],
+    "verification": "sourced",
+    "state": "published",
+    "quarter": "",
+    "life": "unknown",
+    "profession": "",
+    "period": "",
+    "media": []
+  },
+  {
+    "id": "bronzes",
+    "kind": "museum",
+    "title": "Ifẹ̀ sculpture",
+    "body": "Museum research describes the remarkable naturalism of Ifẹ̀ sculpture in terracotta and cast metal. Consult the linked museum collection for images and object rights.",
+    "titleYo": "",
+    "bodyYo": "",
+    "sources": [
+      {
+        "label": "Metropolitan Museum of Art: Ife",
+        "url": "https://www.metmuseum.org/essays/ife-from-ca-6th-century"
+      }
+    ],
+    "verification": "sourced",
+    "state": "published",
+    "quarter": "",
+    "life": "unknown",
+    "profession": "",
+    "period": "",
+    "media": []
+  },
+  {
+    "id": "beads",
+    "kind": "culture",
+    "title": "Glass beads and craftsmanship",
+    "body": "Glass beads were an important product of Ifẹ̀ workshops. Their manufacture and exchange reveal specialist craft knowledge.",
+    "titleYo": "",
+    "bodyYo": "",
+    "sources": [
+      {
+        "label": "Antiquity: Igbo Olokun glassmaking",
+        "url": "https://www.cambridge.org/core/journals/antiquity/article/abs/ileife-and-igbo-olokun-in-the-history-of-glass-in-west-africa/271A101DC136996C91364464ED61A258"
+      }
+    ],
+    "verification": "sourced",
+    "state": "published",
+    "quarter": "",
+    "life": "unknown",
+    "profession": "",
+    "period": "",
+    "media": []
+  },
+  {
+    "id": "oral",
+    "kind": "oral",
+    "title": "Oral history and governance",
+    "body": "Praise poetry and oral accounts are important sources for understanding traditional authority. Oral testimony should be attributed to its narrator and shared with consent.",
+    "titleYo": "",
+    "bodyYo": "",
+    "sources": [
+      {
+        "label": "Journal of Multi-Disciplinary Studies",
+        "url": "https://jms.org.ng/traditional-institutions-governance-and-politics-in-ile-ife-the-oral-literature-perspective/"
+      }
+    ],
+    "verification": "sourced",
+    "state": "published",
+    "quarter": "",
+    "life": "unknown",
+    "profession": "",
+    "period": "",
+    "media": []
+  },
+  {
+    "id": "library-antiquity",
+    "kind": "library",
+    "title": "Igbo Olokun research",
+    "body": "Read the archaeological study on local glass production and its chronology.",
+    "titleYo": "",
+    "bodyYo": "",
+    "sources": [
+      {
+        "label": "Antiquity: Igbo Olokun glassmaking",
+        "url": "https://www.cambridge.org/core/journals/antiquity/article/abs/ileife-and-igbo-olokun-in-the-history-of-glass-in-west-africa/271A101DC136996C91364464ED61A258"
+      }
+    ],
+    "verification": "sourced",
+    "state": "published",
+    "quarter": "",
+    "life": "unknown",
+    "profession": "",
+    "period": "",
+    "media": []
+  },
+  {
+    "id": "library-history",
+    "kind": "library",
+    "title": "Historical research on Ifẹ̀",
+    "body": "A research text discusses the early settlements, traditional quarters and Ifẹ̀–Modakeke relations.",
+    "titleYo": "",
+    "bodyYo": "",
+    "sources": [
+      {
+        "label": "Historical research: Ife–Modakeke relations",
+        "url": "https://repository.run.edu.ng/server/api/core/bitstreams/cbc5fd86-292d-49f7-8098-6349d59daae0/content#page=4"
+      }
+    ],
+    "verification": "sourced",
+    "state": "published",
+    "quarter": "",
+    "life": "unknown",
+    "profession": "",
+    "period": "",
+    "media": []
+  },
+  {
+    "id": "moremi",
+    "kind": "person",
+    "title": "Moremi Àjàṣorò",
+    "body": "Remembered in Ifẹ̀ oral tradition as a heroine who risked her freedom for the protection of her community. Her story is commemorated in sculpture and cultural memory; precise dates are not established.",
+    "titleYo": "",
+    "bodyYo": "",
+    "sources": [
+      {
+        "label": "UN-Habitat: Ile-Ife structure plan",
+        "url": "https://unhabitat.org/sites/default/files/2020/09/ile-ife_print_final.pdf#page=52"
+      }
+    ],
+    "verification": "oral-tradition",
+    "state": "published",
+    "quarter": "",
+    "life": "unknown",
+    "profession": "Historical personalities",
+    "period": "",
+    "media": []
+  },
+  {
+    "id": "luwo",
+    "kind": "person",
+    "title": "Ooni Luwo Gbagida",
+    "body": "Traditions remember Luwo as a woman who held royal authority in Ifẹ̀ and is associated with potsherd paving. Accounts disagree on the chronology and on other possible female monarchs.",
+    "titleYo": "",
+    "bodyYo": "",
+    "sources": [
+      {
+        "label": "National Library of Nigeria historical text",
+        "url": "https://nigeriareposit.nln.gov.ng/server/api/core/bitstreams/1903bb32-7171-4400-97ef-f2071f43d8c5/content#page=139"
+      }
+    ],
+    "verification": "oral-tradition",
+    "state": "published",
+    "quarter": "",
+    "life": "unknown",
+    "profession": "Royalty",
+    "period": "",
+    "media": [],
+    "royal": true
+  },
+  {
+    "id": "olojo",
+    "kind": "culture",
+    "title": "Olojo festival",
+    "body": "Olojo is an annual festival connected with Ogun and Ifẹ̀ sacred kingship. Its public date should be confirmed with the palace each year rather than inferred from previous celebrations.",
+    "titleYo": "",
+    "bodyYo": "",
+    "sources": [
+      {
+        "label": "Africology: The Journal of Pan African Studies",
+        "url": "https://www.jpanafrican.org/docs/vol12no1/12.1-29-Blessing%20%281%29.pdf#page=3"
+      }
+    ],
+    "verification": "oral-tradition",
+    "state": "published",
+    "quarter": "",
+    "life": "unknown",
+    "profession": "",
+    "period": "",
+    "media": []
+  },
+  {
+    "id": "moremi-monument",
+    "kind": "landmark",
+    "title": "Moremi memorial",
+    "body": "The 2013 Osun planning survey recorded a statue of Moremi at the Ooni’s Palace. The monument celebrates a heroine of Ifẹ̀ tradition.",
+    "titleYo": "",
+    "bodyYo": "",
+    "sources": [
+      {
+        "label": "UN-Habitat: Ile-Ife structure plan",
+        "url": "https://unhabitat.org/sites/default/files/2020/09/ile-ife_print_final.pdf#page=52"
+      }
+    ],
+    "verification": "sourced",
+    "state": "published",
+    "quarter": "",
+    "life": "unknown",
+    "profession": "",
+    "period": "",
+    "media": []
+  },
+  {
+    "id": "alakija",
+    "kind": "person",
+    "title": "Princess Tejumade Alakija",
+    "body": "A daughter of Ooni Adesoji Aderemi, she studied history at Westfield College in London between 1947 and 1950. The Queen Mary Students’ Union archive commemorates her educational legacy.",
+    "titleYo": "",
+    "bodyYo": "",
+    "sources": [
+      {
+        "label": "Queen Mary Students’ Union archive",
+        "url": "https://www.qmsu.org/news/article/23493/From-the-Archives-Princess-Tejumade-Alakija/"
+      }
+    ],
+    "verification": "sourced",
+    "state": "published",
+    "quarter": "",
+    "life": "unknown",
+    "profession": "Academia",
+    "period": "",
+    "media": []
+  },
+  {
+    "id": "awofisayo",
+    "kind": "person",
+    "title": "Princess Rafatu Ademinure Awofisayo",
+    "body": "A daughter of Ooni Ademiluyi Ajagun, she was born into the Otutu Royal Compound. She became a notable figure in the local Muslim community as Iya Adinni of Ifeland and died in April 2026, aged 102.",
+    "titleYo": "",
+    "bodyYo": "",
+    "sources": [
+      {
+        "label": "Premium Times obituary",
+        "url": "https://www.premiumtimesng.com/entertainment/naija-fashion/870508-last-surviving-child-of-48th-ooni-of-ife-dies-at-102.html"
+      }
+    ],
+    "verification": "sourced",
+    "state": "published",
+    "quarter": "",
+    "life": "deceased",
+    "profession": "Religion",
+    "period": "",
+    "media": []
+  },
+  {
+    "id": "ademiluyi",
+    "kind": "person",
+    "title": "Oba Ademiluyi Ajagun Lawarikan I",
+    "body": "A monarch whose reign lasted from 1910 to 1930, preceding Adesoji Aderemi.",
+    "titleYo": "",
+    "bodyYo": "",
+    "sources": [
+      {
+        "label": "Premium Times historical profile",
+        "url": "https://www.premiumtimesng.com/entertainment/naija-fashion/870508-last-surviving-child-of-48th-ooni-of-ife-dies-at-102.html"
+      }
+    ],
+    "verification": "sourced",
+    "state": "published",
+    "quarter": "",
+    "life": "deceased",
+    "profession": "Royalty",
+    "period": "1910–1930",
+    "media": [],
+    "royal": true
+  },
+  {
+    "id": "ronke",
+    "kind": "person",
+    "title": "Olori Ronke Ademiluyi Ogunwusi",
+    "body": "A descendant of Ooni Ajagun Ademiluyi, she is known for fashion and cultural entrepreneurship and for initiatives supporting women and girls.",
+    "titleYo": "",
+    "bodyYo": "",
+    "sources": [
+      {
+        "label": "TheWill profile",
+        "url": "https://thewillnews.com/stylish-wives-of-prominent-traditional-rulers/"
+      }
+    ],
+    "verification": "sourced",
+    "state": "published",
+    "quarter": "",
+    "life": "unknown",
+    "profession": "Business",
+    "period": "",
+    "media": []
+  },
+  {
+    "id": "otutu",
+    "kind": "compound",
+    "title": "Otutu Royal Compound",
+    "body": "Published reporting identifies the Otutu Royal Compound with the Lafogido ruling house and the family of Princess Rafatu Awofisayo. Additional family history awaits consent and local verification.",
+    "titleYo": "",
+    "bodyYo": "",
+    "sources": [
+      {
+        "label": "Premium Times obituary",
+        "url": "https://www.premiumtimesng.com/entertainment/naija-fashion/870508-last-surviving-child-of-48th-ooni-of-ife-dies-at-102.html"
+      }
+    ],
+    "verification": "sourced",
+    "state": "published",
+    "quarter": "",
+    "life": "unknown",
+    "profession": "",
+    "period": "",
+    "media": []
+  }
+]

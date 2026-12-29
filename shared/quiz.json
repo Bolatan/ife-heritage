@@ -1,0 +1,26 @@
+[
+  {
+    "question": "How many traditional quarters are documented in modern Ifẹ̀?",
+    "options": ["Five", "Six", "Thirteen"],
+    "answer": 1,
+    "record": "early"
+  },
+  {
+    "question": "What craft is evidenced at Igbo Olokun?",
+    "options": ["Glassmaking", "Paper printing", "Steel rail manufacture"],
+    "answer": 0,
+    "record": "glass"
+  },
+  {
+    "question": "Which monarch also served as governor of the Western Region?",
+    "options": ["Adesoji Aderemi", "Oranmiyan", "Okunade Sijuwade"],
+    "answer": 0,
+    "record": "aderemi"
+  },
+  {
+    "question": "What was the original name of Obafemi Awolowo University?",
+    "options": ["University of Ife", "University of Lagos", "Osun Polytechnic"],
+    "answer": 0,
+    "record": "modern"
+  }
+]
